@@ -5,16 +5,14 @@
 </p>
 
 <p align="center">
-<a href="https://ahmed.tr"><img src="./assets/btn-web.svg" height="44" alt="ahmed.tr"></a>
-<a href="https://linkedin.com/in/ahmedkaratas"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
-<a href="mailto:contact@ahmed.tr"><img src="./assets/btn-mail.svg" height="44" alt="E-posta"></a>
+<a href="https://ahmedkaratas.com"><img src="./assets/btn-web.svg" height="44" alt="ahmedkaratas.com"></a>
 </p>
 
 <img src="./assets/prompt.svg" width="100%" alt="Bu fikri production'a çıkar. Ajanlar yazdı, testler geçti. Kubernetes'te yayında.">
 
 <p align="center">
 <a href="https://github.com/ahmedkaratas/post-bot"><img src="./assets/agents.svg" width="49%" alt="AI Agents: içerik seçen küratörler"></a>
-<a href="https://ahmed.tr"><img src="./assets/kubernetes.svg" width="49%" alt="Kubernetes: kesintisiz production"></a>
+<a href="https://ahmedkaratas.com"><img src="./assets/kubernetes.svg" width="49%" alt="Kubernetes: kesintisiz production"></a>
 </p>
 
 <h2 align="center">AI ekibim</h2>
