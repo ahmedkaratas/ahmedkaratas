@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<a href="https://ahmedkaratas.com"><img src="./assets/btn-web.svg" height="44" alt="ahmedkaratas.com"></a>
+<a href="https://ahmedkaratas.com"><img src="./assets/btn-site.svg" height="44" alt="ahmedkaratas.com"></a>
 </p>
 
 <img src="./assets/prompt.svg" width="100%" alt="Bu fikri production'a çıkar. Ajanlar yazdı, testler geçti. Kubernetes'te yayında.">

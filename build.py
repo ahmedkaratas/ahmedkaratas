@@ -14,7 +14,7 @@ ISIM = "AHMED"
 SLOGAN = "DevOps mühendisi. AI ile üretiyor, production'da yaşatıyor."
 SORU = "Bu fikri production'a çıkar."
 CEVAP = ["Ajanlar yazdı, testler geçti.", "Kubernetes'te yayında."]
-BUTONLAR = {"web": "ahmedkaratas.com"}
+BUTONLAR = {"site": "ahmedkaratas.com"}
 # ───────────────────────────────────
 
 NM = sys.argv[1] if len(sys.argv) > 1 else "node_modules"
