@@ -1,4 +1,4 @@
-<img src="./assets/hero.svg" width="100%" alt="Ahmed Karataş, 2027. DevOps mühendisi. AI ile üretiyor, production'da yaşatıyor.">
+<img src="./assets/hero.svg" width="100%" alt="Merhaba, ben Ahmed. DevOps mühendisi. AI ile üretiyor, production'da yaşatıyor.">
 
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=900&color=6C8CFF&center=true&vCenter=true&width=760&height=50&lines=Kubernetes+k%C3%BCmeleri+y%C3%B6netiyorum;AI+ile+fikirden+production%27a;%C3%96nce+%C3%A7al%C4%B1%C5%9Fs%C4%B1n%2C+sonra+parlas%C4%B1n" alt="Kubernetes kümeleri yönetiyorum. AI ile fikirden production'a. Önce çalışsın, sonra parlasın.">
@@ -19,11 +19,15 @@
 
 <h2 align="center">AI ekibim</h2>
 
+<img src="./assets/team.svg" width="100%" alt="Claude planı çıkardı, API'yi yazdı, PR'ı açtı. Codex testleri yazdı, hatayı yakaladı, PR'ı onayladı.">
+
 <p align="center">
 <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude">
-<img src="https://img.shields.io/badge/Gemini-3558E6?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
+<img src="https://img.shields.io/badge/Codex-101010?style=for-the-badge" alt="Codex">
 <img src="https://img.shields.io/badge/AI_Agents-090C18?style=for-the-badge" alt="AI Agents">
 </p>
+
+<img src="./assets/pipeline.svg" width="100%" alt="Fikir, kod, test, deploy, canlı">
 
 <h2 align="center">Cephanelik</h2>
 
@@ -43,11 +47,11 @@
 
 <h2 align="center">Yayında</h2>
 
-| Proje | Ne yapıyor? | Teknoloji |
-| :-- | :-- | :-- |
-| [**Master Medya**](https://mastermedya.com) | Tescilli, self-hosted uygulama platformu | Next.js, Docker, Coolify |
-| [**Watch Me**](https://apps.apple.com/app/watch-me/id6762060639) | App Store'da, Apple TV tadında iOS uygulaması | SwiftUI, StoreKit |
-| [**post-bot**](https://github.com/ahmedkaratas/post-bot) | Reels ve tweet seçip Instagram'a hazırlayan AI ajanları | Python, Gemini, Claude |
-| [**Sanalika Yol Tarifi**](https://sanalika.com.tr) | Oyunda hedefe en kısa yolu bulan araç | Web |
+<p align="center">
+<a href="https://mastermedya.com"><img src="./assets/p-mastermedya.svg" width="49%" alt="Master Medya: self-hosted uygulama platformu"></a>
+<a href="https://apps.apple.com/app/watch-me/id6762060639"><img src="./assets/p-watchme.svg" width="49%" alt="Watch Me: App Store'da iOS uygulaması"></a>
+<a href="https://github.com/ahmedkaratas/post-bot"><img src="./assets/p-postbot.svg" width="49%" alt="post-bot: içeriği AI ajanları seçiyor"></a>
+<a href="https://sanalika.com.tr"><img src="./assets/p-sanalika.svg" width="49%" alt="Sanalika Yol Tarifi: hedefe en kısa güzergâh"></a>
+</p>
 
 <p align="center"><sub>Önce çalışsın, sonra parlasın.</sub></p>
