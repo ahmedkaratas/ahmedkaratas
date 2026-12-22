@@ -51,5 +51,3 @@
 <a href="https://github.com/ahmedkaratas/post-bot"><img src="./assets/p-postbot.svg" width="49%" alt="post-bot: içeriği AI ajanları seçiyor"></a>
 <a href="https://sanalika.com.tr"><img src="./assets/p-sanalika.svg" width="49%" alt="Sanalika Yol Tarifi: hedefe en kısa güzergâh"></a>
 </p>
-
-<p align="center"><sub>Önce çalışsın, sonra parlasın.</sub></p>
